@@ -1,0 +1,21 @@
+{
+ "corpus": "br/rondonia/acts",
+ "path": "brazil/rondonia/acts",
+ "acts": 1,
+ "future_branch": "futuro",
+ "publisher": "Assembleia Legislativa do Estado de Rondônia (ALE/RO)",
+ "name": "Rondônia",
+ "code": "BR-RO",
+ "language": "pt",
+ "coverage": "1 acts, 1 dated versions from 2026-06-17 to 2026-06-17; current text only, as the publisher gave it",
+ "history": "current-only",
+ "history_from": "2026-06-17",
+ "record_to": "2026-10-30",
+ "checked_on": "2026-10-30",
+ "record_note": "Publisher: Assembleia Legislativa do Estado de Rondônia (ALE/RO).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
