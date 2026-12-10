@@ -59,7 +59,7 @@ DECISIONS = [
     'article. The text of Emenda Constitucional nº 146/2021 that the PDF reprints after the signatures is an amending '
     'act, not part of the Constituição, and is left out.',
 ]
-AI = ["Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal "
+AI = ["An AI model wrote Lexifina's code and chose the sources. No model output is used as legal "
       "text or dates: every word comes from the Assembleia Legislativa's PDF."]
 
 
